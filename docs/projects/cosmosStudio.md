@@ -4,6 +4,10 @@ description: A channel-agnostic AI short-form video studio — one repo you clon
 tags: [Remotion, LTX-2, FLUX.2, MLX, mflux, Parler, Kokoro, F5-TTS, Apple Silicon, FastAPI, Python]
 ---
 
+<p align="center">
+  <img src="/img/cosmosStudio/logo.svg" width="140" alt="cosmosStudio logo" />
+</p>
+
 # cosmosStudio
 
 A channel-agnostic short-form video studio I've been building — one repo, you clone it, drop in content, ship a channel. Source lives in [the repo](https://github.com/kalyanramchimmili/cosmosStudio). You can see what it actually ships over at [@cosmicRitham on YouTube](https://www.youtube.com/@cosmicRitham) and [@cosmic.ritham on Instagram](https://www.instagram.com/cosmic.ritham/).
